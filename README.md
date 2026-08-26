@@ -9,16 +9,16 @@
 <div align="center">
 
 <a href="https://github.com/Mohammed-Adel1">
-  <img src="https://img.shields.io/badge/GitHub-Mohammed--Adel1-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-Mohammed--Adel1-0f172a?style=for-the-badge&logo=github&logoColor=white&labelColor=1e293b" />
 </a>
 <a href="https://www.linkedin.com/in/mohammed-adel-baa970298">
-  <img src="https://img.shields.io/badge/LinkedIn-Mohammed%20Adel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-Mohammed%20Adel-2563eb?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1e293b" />
 </a>
 <a href="https://twitter.com/mohamme31311796">
-  <img src="https://img.shields.io/badge/X-@mohamme31311796-000000?style=for-the-badge&logo=x&logoColor=white" />
+  <img src="https://img.shields.io/badge/X-mohamme31311796-06b6d4?style=for-the-badge&logo=x&logoColor=white&labelColor=1e293b" />
 </a>
 <a href="mailto:mohammed.tawakol0@gmail.com">
-  <img src="https://img.shields.io/badge/Email-mohammed.tawakol0%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-mohammed.tawakol0@gmail.com-334155?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1e293b" />
 </a>
 
 </div>
@@ -59,53 +59,3 @@ I'm an **AI Engineer** passionate about building intelligent systems and solving
 </p>
 
 ---
-
-## Core Skills
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-- Problem Solving
-- Algorithms & Data Structures
-- Machine Learning
-- Deep Learning
-
-</td>
-<td valign="top" width="50%">
-
-- Data Analysis
-- Python Development
-- C++ Development
-- PostgreSQL, Git & GitHub
-
-</td>
-</tr>
-</table>
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Mohammed-Adel1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mohammed-Adel1&theme=tokyonight&hide_border=true" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammed-Adel1&layout=compact&theme=tokyonight&hide_border=true" width="48%"/>
-
-</div>
-
----
-
-<div align="center">
-
-### Let's Connect
-
-If you'd like to collaborate, discuss AI/ML, or just say hi — feel free to reach out!
-
-<a href="mailto:mohammed.tawakol0@gmail.com">mohammed.tawakol0@gmail.com</a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:2563eb,100:0f172a&height=100&section=footer" width="100%"/>
-
-</div>
