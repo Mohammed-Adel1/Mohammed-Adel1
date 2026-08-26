@@ -1,97 +1,91 @@
-## Hi there 👋
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=220&section=header&text=Mohammed%20Adel&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20Machine%20Learning%20%7C%20Problem%20Solving&descAlignY=60&descSize=18" width="100%"/>
+# 👋 Hi, I'm Mohammed Adel
+
+### 🤖 AI Engineer | Problem Solver | Machine Learning Enthusiast
+
+<p>
+  <a href="https://github.com/Mohammed-Adel1">
+    <img src="https://img.shields.io/badge/GitHub-Mohammed--Adel1-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:Mohammed.tawakol0@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/mohammed-adel-baa970298">
+    <img src="https://img.shields.io/badge/LinkedIn-Mohammed%20Adel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://twitter.com/mohamme31311796">
+    <img src="https://img.shields.io/badge/Twitter-@mohamme31311796-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" width="100%"/>
 
 </div>
 
-<div align="center">
+---
 
-<a href="https://github.com/Mohammed-Adel1">
-<img src="https://img.shields.io/badge/GitHub-Mohammed--Adel1-181717?style=flat-square&logo=github" />
-</a>
-<a href="https://www.linkedin.com/in/mohammed-adel-baa970298">
-<img src="https://img.shields.io/badge/LinkedIn-Mohammed%20Adel-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://twitter.com/mohamme31311796">
-<img src="https://img.shields.io/badge/X-@mohamme31311796-000000?style=flat-square&logo=x&logoColor=white" />
-</a>
-<a href="mailto:Mohammed.tawakol0@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" />
-</a>
+## 🧠 About Me
 
-</div>
+I'm an **AI Engineer** passionate about building intelligent systems and solving complex problems through programming, mathematics, and machine learning.
 
-<br>
+I enjoy working with **Python and C++**, exploring machine learning and deep learning with **PyTorch**, and transforming data into useful insights using tools such as **NumPy** and **Pandas**.
 
-## About Me
+I'm continuously improving my **problem-solving skills** and expanding my knowledge across Artificial Intelligence, Machine Learning, and software engineering.
 
-I'm an **AI Engineer** interested in building intelligent systems and solving complex problems through programming, machine learning, and data.
-
-My main focus is on **Python, C++, Machine Learning, Deep Learning, and Data Analysis**, with hands-on experience using technologies such as **PyTorch, NumPy, Pandas, and PostgreSQL**.
-
-I'm continuously working on improving my problem-solving skills and developing practical AI solutions.
+> 🚀 **My goal:** Build intelligent, efficient, and impactful solutions.
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-### Programming Languages
+### 👨‍💻 Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,cpp" />
+  <img src="https://skillicons.dev/icons?i=cpp,python" />
 </p>
 
-### Machine Learning & Data
+### 🤖 AI / Machine Learning
 
 <p>
-<img src="https://skillicons.dev/icons?i=pytorch" />
-<img src="https://skillicons.dev/icons?i=numpy" />
-<img src="https://skillicons.dev/icons?i=pandas" />
+  <img src="https://skillicons.dev/icons?i=pytorch" />
 </p>
 
-### Database & Tools
+<p>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+</p>
+
+### 🗄️ Database
 
 <p>
-<img src="https://skillicons.dev/icons?i=postgresql,git,github" />
+  <img src="https://skillicons.dev/icons?i=postgresql" />
+</p>
+
+### ⚙️ Tools & Version Control
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github" />
 </p>
 
 ---
 
-## Core Skills
+## 💡 Core Skills
 
-* Problem Solving
-* Algorithms & Data Structures
-* Machine Learning
-* Deep Learning
-* Data Analysis
-* Python Development
-* C++ Development
-* PostgreSQL
-* Git & GitHub
-
----
-
-## AI & Machine Learning
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Artificial-Intelligence.gif" width="450"/>
-
-</div>
-
-I'm particularly interested in:
-
-* Machine Learning
-* Deep Learning
-* Neural Networks
-* Data Processing
-* Model Development
-* AI Applications
+| Skill               | Description                                                       |
+| ------------------- | ----------------------------------------------------------------- |
+| 🧩 Problem Solving  | Breaking down complex problems and developing efficient solutions |
+| 🤖 Machine Learning | Building and experimenting with ML models                         |
+| 🧠 Deep Learning    | Working with neural networks and PyTorch                          |
+| 📊 Data Analysis    | Processing and analyzing data with NumPy & Pandas                 |
+| 💻 C++              | Algorithmic thinking and efficient programming                    |
+| 🐍 Python           | AI, ML, automation, and data-oriented development                 |
+| 🗄️ PostgreSQL      | Relational database design and querying                           |
+| 🔧 Git & GitHub     | Version control and collaborative development                     |
 
 ---
 
-## GitHub Statistics
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -111,65 +105,68 @@ I'm particularly interested in:
 
 ---
 
-## Contribution Activity
+## 🐍 Contribution Graph
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohammed-Adel1&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
+<img src="https://raw.githubusercontent.com/Mohammed-Adel1/Mohammed-Adel1/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
 
 </div>
 
 ---
 
-## Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Mohammed-Adel1/Mohammed-Adel1/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
-
-</div>
-
----
-
-## Current Focus
+## 🎯 Current Focus
 
 ```text
-Artificial Intelligence
-Machine Learning
-Deep Learning
-PyTorch
-Data Analysis
-Algorithms & Problem Solving
-C++
-Python
-PostgreSQL
+Artificial Intelligence     ███████████████████░░   90%
+Machine Learning            ██████████████████░░░   85%
+Deep Learning               ████████████████░░░░░   80%
+Python                      ████████████████████░   95%
+C++                         █████████████████░░░░   85%
+Problem Solving             ██████████████████░░░   90%
+Data Analysis               ████████████████░░░░░   80%
 ```
 
 ---
 
-## Connect With Me
+## 🌱 What I'm Learning
+
+* 🧠 Machine Learning & Deep Learning
+* 🔥 PyTorch
+* 📊 Data Analysis & Data Processing
+* 🧮 Algorithms & Problem Solving
+* ⚡ Efficient C++ Programming
+* 🗄️ Database Systems & PostgreSQL
+* 🚀 Building real-world AI applications
+
+---
+
+## 📫 Let's Connect
 
 <div align="center">
 
 <a href="mailto:Mohammed.tawakol0@gmail.com">
-<img src="https://img.shields.io/badge/Email-Mohammed.tawakol0%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gmail-Mohammed.tawakol0%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/mohammed-adel-baa970298">
-<img src="https://img.shields.io/badge/LinkedIn-Mohammed%20Adel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Mohammed%20Adel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://twitter.com/mohamme31311796">
-<img src="https://img.shields.io/badge/X-@mohamme31311796-000000?style=for-the-badge&logo=x&logoColor=white"/>
+  <img src="https://img.shields.io/badge/X-@mohamme31311796-000000?style=for-the-badge&logo=x&logoColor=white"/>
 </a>
 
 </div>
 
-<br>
+---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=120&section=footer" width="100%"/>
+### 💭 "Turning problems into intelligent solutions."
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>
 
 </div>
-
